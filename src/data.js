@@ -17,6 +17,11 @@ export const profile = {
     instagramDev: 'https://www.instagram.com/yousufali.dev',
     instagramGames: 'https://www.instagram.com/by.yousufali',
   },
+  // Usernames that have no direct profile link. Shown on the Contact page with a copy button.
+  handles: {
+    discord: 'ch-yousufali',
+    slack: 'ch-yousufali',
+  },
 }
 
 // Shown in the footer and on the Contact page.

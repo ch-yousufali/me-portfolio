@@ -25,7 +25,7 @@ function sanitize(c) {
   const l = c.profile.links || {}
   return {
     ...c,
-    profile: { ...c.profile, roles: arr(c.profile.roles).map(str).filter(Boolean), links: Object.fromEntries(Object.entries(l).map(([k, v]) => [k, cleanUrl(v)])) },
+    profile: { ...c.profile, handles: Object.fromEntries(Object.entries(c.profile.handles || {}).map(([k, v]) => [k, str(v).slice(0, 60)])), roles: arr(c.profile.roles).map(str).filter(Boolean), links: Object.fromEntries(Object.entries(l).map(([k, v]) => [k, cleanUrl(v)])) },
     projects: links(c.projects),
     hackathons: links(c.hackathons),
     openSource: links(c.openSource),
@@ -37,7 +37,7 @@ function sanitize(c) {
 export function merge(rows = {}) {
   const out = { ...DEFAULTS }
   for (const k of KEYS) if (rows[k] != null) out[k] = rows[k]
-  if (rows.profile) out.profile = { ...DEFAULTS.profile, ...rows.profile, links: { ...DEFAULTS.profile.links, ...(rows.profile.links || {}) } }
+  if (rows.profile) out.profile = { ...DEFAULTS.profile, ...rows.profile, links: { ...DEFAULTS.profile.links, ...(rows.profile.links || {}) }, handles: { ...DEFAULTS.profile.handles, ...(rows.profile.handles || {}) } }
   if (rows.about) out.about = { ...DEFAULTS.about, ...rows.about }
   return sanitize(out)
 }

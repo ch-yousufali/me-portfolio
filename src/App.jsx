@@ -624,6 +624,35 @@ function CategorySelect({ value, onChange, invalid }) {
   )
 }
 
+function Handle({ label, value }) {
+  const [copied, setCopied] = useState(false)
+  const copy = async () => {
+    let ok = false
+    try { await navigator.clipboard.writeText(value); ok = true } catch { /* fall back below */ }
+    if (!ok) {
+      // Older browsers, or pages where the clipboard API is blocked.
+      const ta = document.createElement('textarea')
+      ta.value = value
+      ta.setAttribute('readonly', '')
+      ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0'
+      document.body.appendChild(ta)
+      ta.select()
+      try { ok = document.execCommand('copy') } catch { ok = false }
+      ta.remove()
+    }
+    if (!ok) return
+    setCopied(true)
+    setTimeout(() => setCopied(false), 1600)
+  }
+  return (
+    <li className="handle">
+      <span className="h-label">{label}</span>
+      <code>{value}</code>
+      <button type="button" onClick={copy} aria-label={`Copy my ${label} username`} className={copied ? 'ok' : ''}>{copied ? 'Copied' : 'Copy'}</button>
+    </li>
+  )
+}
+
 function ContactPage() {
   const { profile, socials } = useContent()
   const [state, setState] = useState('idle') // idle | sending | sent | error
@@ -669,6 +698,12 @@ function ContactPage() {
           <ul className="links">
             {socials.map((s) => <li key={s.label}><A href={s.href}>{s.label} ↗</A></li>)}
           </ul>
+          {(profile.handles?.discord || profile.handles?.slack) && (
+            <ul className="handles" aria-label="Usernames">
+              {profile.handles.discord && <Handle label="Discord" value={profile.handles.discord} />}
+              {profile.handles.slack && <Handle label="Slack" value={profile.handles.slack} />}
+            </ul>
+          )}
         </div>
         <div className="formbox">
           {state === 'sent' ? (

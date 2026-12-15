@@ -365,3 +365,12 @@ form button[disabled]{opacity:.6;cursor:progress;transform:none}
 @media (max-width:480px){.work-with{padding:1.5rem}.work-with .btn.lg{font-size:.95rem;padding:.95rem 1.4rem}}
 
 .back span{display:inline-block;line-height:1;font-size:1.05em;transform:translateY(-.06em)}
+
+/* ---------- contact: usernames without a profile link (Discord, Slack) ---------- */
+.handles{display:grid;gap:.6rem;margin-top:1.4rem}
+.handle{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;font-size:.95rem}
+.handle .h-label{min-width:4.2rem;color:var(--mute);font-size:.85rem}
+.handle code{font-family:var(--mono);font-size:.85rem;background:var(--soft);padding:.3rem .65rem;border-radius:8px}
+.handle button{font-size:.76rem;font-weight:500;padding:.3rem .75rem;border:1px solid var(--line);border-radius:99px;transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.handle button:hover{border-color:var(--fg);transform:translateY(-1px)}
+.handle button.ok{background:var(--fg);color:#fff;border-color:var(--fg)}

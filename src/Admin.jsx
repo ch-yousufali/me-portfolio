@@ -22,6 +22,8 @@ const SCHEMAS = {
       ['links.x', 'X URL', 'url'],
       ['links.instagramDev', 'Instagram (Dev) URL', 'url'],
       ['links.instagramGames', 'Instagram (Games) URL', 'url'],
+      ['handles.discord', 'Discord username', 'text', 60],
+      ['handles.slack', 'Slack username', 'text', 60],
     ],
   },
   about: {
