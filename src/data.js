@@ -103,9 +103,9 @@ export const projects = [
     title: 'ITQAN',
     cat: 'AI',
     kind: 'AI research tool',
-    blurb: 'Reads ancient polyherbal formulations and surfaces cross-plant molecular findings, each traced to measured evidence.',
-    stack: ['Python', 'TypeScript', 'Docker'],
-    href: `${GH}/ITQAN-Ethnohackathon`,
+    blurb: 'Turns a traditional polyherbal formulation into a ranked research brief: compounds from different plants that hit the same protein target, each finding traced to its source data.',
+    stack: ['Next.js', 'FastAPI', 'PostgreSQL'],
+    href: `${GH}/EthnoSynergy`,
     live: 'https://itqan-flame.vercel.app/',
   },
   {
@@ -217,9 +217,9 @@ export const hackathons = [
     title: 'ITQAN',
     event: 'Ethnohackathon',
     date: 'Nov 2026',
-    blurb: 'AI that reads ancient polyherbal formulations and surfaces cross-plant molecular findings, every one traced to measured evidence.',
-    stack: ['Python', 'TypeScript', 'Docker'],
-    href: `${GH}/ITQAN-Ethnohackathon`,
+    blurb: 'Turns a traditional polyherbal formulation into a ranked research brief: compounds from different plants that hit the same protein target, each finding traced to its source data.',
+    stack: ['Next.js', 'FastAPI', 'PostgreSQL'],
+    href: `${GH}/EthnoSynergy`,
     live: 'https://itqan-flame.vercel.app/',
   },
   {
@@ -288,6 +288,15 @@ export const openSource = [
       'A web app for the Centre for High Energy Physics, Punjab University. It replaces WhatsApp for department announcements, events and the faculty directory.',
     tags: ['React', 'FastAPI', 'PostgreSQL'],
     href: `${GH}/department-portal`,
+  },
+  {
+    title: 'ITQAN',
+    year: '2026',
+    blurb:
+      'An AI research tool for traditional polyherbal medicine, built for the Ethnohackathon. It finds compounds from different plants that act on the same protein target, shows the measured evidence behind each finding and suggests lab experiments to test it. A research tool, not medical advice.',
+    tags: ['Next.js', 'FastAPI', 'PostgreSQL'],
+    href: `${GH}/EthnoSynergy`,
+    live: 'https://itqan-flame.vercel.app/',
   },
 ]
 
