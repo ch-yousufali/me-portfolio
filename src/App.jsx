@@ -690,7 +690,7 @@ function ContactPage() {
   return (
     <section className="page">
       <p className="mono">... /contact ...</p>
-      <h1 className="page-h">Let’s <mark>talk.</mark></h1>
+      <h1 className="page-h">Let’s connect <mark>&amp;&nbsp;talk.</mark></h1>
       <div className="contact-grid">
         <div>
           <p className="lead">Have a project, a question, or want to contribute to something I’ve open-sourced? Write to me.</p>

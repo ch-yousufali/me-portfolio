@@ -44,7 +44,7 @@ export function merge(rows = {}) {
 
 export function socialsOf(p) {
   const l = p.links || {}
-  return [['GitHub', l.github], ['LinkedIn', l.linkedin], ['X', l.x], ['Instagram (Dev)', l.instagramDev], ['Instagram (Games)', l.instagramGames]]
+  return [['GitHub', l.github], ['LinkedIn', l.linkedin], ['X', l.x], ['Instagram (Dev)', l.instagramDev], ['Instagram (Games)', l.instagramGames], ['YouTube', l.youtube]]
     .filter(([, h]) => h)
     .map(([label, href]) => ({ label, href }))
 }

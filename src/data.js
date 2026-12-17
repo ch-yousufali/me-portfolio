@@ -16,11 +16,12 @@ export const profile = {
     x: 'https://x.com/ch_yousufali',
     instagramDev: 'https://www.instagram.com/yousufali.dev',
     instagramGames: 'https://www.instagram.com/by.yousufali',
+    youtube: 'https://www.youtube.com/@ch-yousufali',
   },
   // Usernames that have no direct profile link. Shown on the Contact page with a copy button.
   handles: {
     discord: 'ch-yousufali',
-    slack: 'ch-yousufali',
+    slack: 'ch.yousufali',
   },
 }
 
@@ -31,6 +32,7 @@ export const socials = [
   { label: 'X', href: profile.links.x },
   { label: 'Instagram (Dev)', href: profile.links.instagramDev },
   { label: 'Instagram (Games)', href: profile.links.instagramGames },
+  { label: 'YouTube', href: profile.links.youtube },
 ]
 
 // Roles that cycle in the hero heading.
@@ -274,20 +276,11 @@ export const openSource = [
   {
     title: 'iLoveAssignments',
     year: '2026',
-    status: 'Going public soon',
     blurb:
       'Turns typed or pasted text into realistic handwritten A4 and US Letter pages, ready to print or save as PDF. 17 handwriting fonts, ruled, squared and dotted paper, no account and no uploads. Everything runs in your browser.',
     tags: ['Next.js', 'TypeScript', 'FastAPI'],
     href: `${GH}/iLoveAssignments`,
     live: 'https://iloveassignments.com',
-  },
-  {
-    title: 'CHEP Department Portal',
-    year: '2026',
-    blurb:
-      'A web app for the Centre for High Energy Physics, Punjab University. It replaces WhatsApp for department announcements, events and the faculty directory.',
-    tags: ['React', 'FastAPI', 'PostgreSQL'],
-    href: `${GH}/department-portal`,
   },
   {
     title: 'ITQAN',

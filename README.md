@@ -15,7 +15,7 @@ I care about readable code, simple architecture and good docs.
 
 ## Find me
 
-[GitHub](https://github.com/ch-yousufali) · [LinkedIn](https://www.linkedin.com/in/ch-yousufali) · [X](https://x.com/ch_yousufali) · [Instagram (dev)](https://www.instagram.com/yousufali.dev) · [Instagram (games)](https://www.instagram.com/by.yousufali)
+[GitHub](https://github.com/ch-yousufali) · [LinkedIn](https://www.linkedin.com/in/ch-yousufali) · [X](https://x.com/ch_yousufali) · [Instagram (dev)](https://www.instagram.com/yousufali.dev) · [Instagram (games)](https://www.instagram.com/by.yousufali) · [YouTube](https://www.youtube.com/@ch-yousufali)
 
 ---
 
